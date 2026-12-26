@@ -144,7 +144,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/tavily-ai/skills.git",
-        "sha": "ea5e8201b0d3ed9c10b70b71187589bd761fe2d2"
+        "sha": "7805c202e844e1542d54a2458dbcec8e08245eef"
       },
       "homepage": "https://www.tavily.com/"
     },
